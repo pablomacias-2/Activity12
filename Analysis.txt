@@ -1,0 +1,6 @@
+Describe how you and your partner approached code organization/structure to make it easier to test.
+
+Because of testing, our team made sure to limit the number of functions by drawing out a diagram and 
+modularlizing the code. Knowing that both players have an identical player class, we used one 
+class for our 2 player objects and used one board class for the game setup. Each function is distinct within 
+its respective class which makes it easy to see what we need to test. 
